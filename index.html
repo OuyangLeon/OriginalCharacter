@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>原设 · ORIGINAL CHARACTER</title>
-<meta name="description" content="《原设》是一本关于原创角色、世界观与叙事的独立刊物。在纸页之间，遇见尚未被命名的人。">
+<meta name="description" content="《原设》是一本关于OC和世界观的独立刊物。">
 <meta name="theme-color" content="#f4efe5">
 <meta property="og:title" content="原设 · ORIGINAL CHARACTER">
-<meta property="og:description" content="一本关于原创角色、世界观与叙事的独立刊物。">
+<meta property="og:description" content="一本关于OC和世界观的独立刊物。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%23b5121b'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='serif' font-size='42' fill='%23fbf8f1'%3E原%3C/text%3E%3C/svg%3E">
 <style>
@@ -1753,7 +1753,7 @@ svg{display:block}
       return;
     }
     setActiveNav('home');
-    setMeta('原设 · ORIGINAL CHARACTER', site.description || '一本关于原创角色、世界观与叙事的独立刊物。');
+    setMeta('原设 · ORIGINAL CHARACTER', site.description || '一本关于OC和世界观事的独立刊物。');
 
     const lr = resolveLastRead();
     const lrDone = lr ? lr.percent >= 0.995 : false;
@@ -1764,7 +1764,7 @@ svg{display:block}
     const marqueeItems = [
       '原设', 'ORIGINAL CHARACTER', issue.title,
       ...((issue.articles || []).map((a) => a.title)),
-      '纸页会旧，设定会继续生长'
+      'OC和世界观的杂志'
     ];
     const marqueeGroup = marqueeItems.map((t) => `<span>${esc(t)}</span>`).join('');
 
@@ -1774,10 +1774,10 @@ svg{display:block}
           <div class="hero-watermark" aria-hidden="true">设</div>
           <div class="shell">
             <div class="hero-copy">
-              <div class="hero-kicker"><span class="line"></span><span>独立设定志 · ${esc(issue.title)}</span></div>
+              <div class="hero-kicker"><span class="line"></span><span>${esc(issue.title)}</span></div>
               <h1 class="hero-title">原<span class="accent">设</span></h1>
               <div class="hero-latin">ORIGINAL CHARACTER</div>
-              <p class="hero-lead">${esc(site.tagline || '在纸页之间，遇见尚未被命名的人。')}</p>
+              <p class="hero-lead">${esc(site.tagline || '')}</p>
               <p class="hero-desc">${esc(issue.description || site.description || '')}</p>
               <div class="hero-actions">
                 <a class="btn btn--primary" href="${primaryHref}">${esc(primaryLabel)} <span class="arrow">→</span></a>
@@ -1821,14 +1821,6 @@ svg{display:block}
           <div class="shell">
             ${sectionHead('03', '刊物档案', 'THE ARCHIVE')}
             <div class="archive-list">${archiveCards()}</div>
-          </div>
-        </section>
-
-        <section class="section section--tight">
-          <div class="shell editor-note">
-            <p class="eyebrow">EDITOR'S NOTE</p>
-            <blockquote>“我们先为一个角色起名，然后才慢慢知道他是谁。”</blockquote>
-            <p>——《原设》编辑室</p>
           </div>
         </section>
       </div>
