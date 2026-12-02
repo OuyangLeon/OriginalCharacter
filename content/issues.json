@@ -2,7 +2,8 @@
   "site": {
     "title": "原设",
     "latin": "ORIGINAL CHARACTER",
-    "description": "《原设》是一本关于OC和世界观的独立刊物。每一期收录若干篇文章与一组画作。",
+    "tagline": "在纸页之间，遇见尚未被命名的人。",
+    "description": "《原设》是一本关于原创角色、世界观与叙事的独立刊物。每一期收录若干篇文章与一组画作，以纸刊的排版呈现，在屏幕上继续生长。",
     "editor": "欧阳狮子",
     "email": "1458643298@qq.com",
     "group": "1135053678",
@@ -17,9 +18,11 @@
       "date": "2026-12-02",
       "dateLabel": "2026 年 12 月",
       "cover": "content/issue-01/cover.webp",
+      "coverAlt": "《原设》创刊号封面：金发红裙的少女手持一截新枝",
       "coverW": 1800,
       "coverH": 2348,
       "tagline": "九篇文章，十八幅画作。从一个名字开始，建造一整个世界。",
+      "description": "创刊号收录九篇文章与十八幅画作：有人物传记与帝国战史，也有异世界漫游、福利院里的魔法少女和公路尽头的游荡者。纸页之上，设定第一次获得自己的呼吸。",
       "editor": "欧阳狮子",
       "coverArtist": "静静",
       "contact": "1458643298@qq.com",
@@ -46,6 +49,7 @@
           "chars": 1526,
           "minutes": 4,
           "file": "content/issue-01/articles/01-meimingyi.md",
+          "summary": ""
         },
         {
           "id": "qishi",
@@ -59,6 +63,7 @@
           "chars": 1855,
           "minutes": 5,
           "file": "content/issue-01/articles/02-qishi.md",
+          "summary": ""
         },
         {
           "id": "huangli",
@@ -72,6 +77,7 @@
           "chars": 8028,
           "minutes": 22,
           "file": "content/issue-01/articles/03-huangli.md",
+          "summary": ""
         },
         {
           "id": "amoro",
@@ -85,6 +91,7 @@
           "chars": 1046,
           "minutes": 3,
           "file": "content/issue-01/articles/04-amoro.md",
+          "summary": ""
         },
         {
           "id": "isabella",
@@ -98,6 +105,7 @@
           "chars": 8209,
           "minutes": 22,
           "file": "content/issue-01/articles/05-isabella.md",
+          "summary": ""
         },
         {
           "id": "shanan",
@@ -111,6 +119,7 @@
           "chars": 829,
           "minutes": 3,
           "file": "content/issue-01/articles/06-shanan.md",
+          "summary": ""
         },
         {
           "id": "xieshen",
@@ -124,6 +133,7 @@
           "chars": 2835,
           "minutes": 8,
           "file": "content/issue-01/articles/07-xieshen.md",
+          "summary": ""
         },
         {
           "id": "yinlaita",
@@ -137,6 +147,7 @@
           "chars": 8582,
           "minutes": 23,
           "file": "content/issue-01/articles/08-yinlaita.md",
+          "summary": ""
         },
         {
           "id": "youduangzhe",
@@ -150,10 +161,11 @@
           "chars": 2458,
           "minutes": 7,
           "file": "content/issue-01/articles/09-youduangzhe.md",
+          "summary": ""
         }
       ],
       "gallery": {
-        "intro": "本期十八幅画作，点击任意一幅进入大图。",
+        "intro": "本期十八幅画作，按纸刊内页顺序陈列。点击任意一幅进入大图。",
         "items": [
           { "no": "01", "title": "HUNTERS·Error", "artist": "顶级过肺王", "page": 5, "src": "content/issue-01/plates/01.webp", "thumb": "content/issue-01/thumbs/01.webp", "w": 1280, "h": 1095 },
           { "no": "02", "title": "g女士双马尾的时候", "artist": "Gogh", "page": 7, "src": "content/issue-01/plates/02.webp", "thumb": "content/issue-01/thumbs/02.webp", "w": 1280, "h": 968 },
@@ -174,6 +186,10 @@
           { "no": "17", "title": "护盾的哀珠和璞随", "artist": "迪叻曼钦娜 Drếmyessa Tinhnõi", "page": 25, "src": "content/issue-01/plates/17.webp", "thumb": "content/issue-01/thumbs/17.webp", "w": 1700, "h": 1700 },
           { "no": "18", "title": "机能服设之三", "artist": "雾切兰", "page": 26, "src": "content/issue-01/plates/18.webp", "thumb": "content/issue-01/thumbs/18.webp", "w": 448, "h": 925 }
         ]
+      }
+    }
+  ]
+}
       }
     }
   ]
